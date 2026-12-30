@@ -28,14 +28,14 @@ pdflatex -interaction=nonstopmode -halt-on-error main.tex
 
 ## Production targets
 
-| Target | Intended process | State as of 2026-11-07 |
+| Target | Intended process | State as of 2026-11-10 (UTC) |
 | :-- | :-- | :-- |
-| Hardcover PDF | Overleaf/pdfLaTeX → KDP preview → physical proof | Submitted to KDP; physical proof ordered |
-| Kindle EPUB | Separate LaTeX-derived EPUB build → KDP online preview | Planned; not released |
+| Hardcover PDF | Overleaf/pdfLaTeX → KDP preview → physical proof | KDP confirmed availability 2026-11-09; physical proof ordered, evaluation not verified |
+| Kindle reflowable edition | Separate eBook build → KDP online preview | KDP confirmed availability 2026-11-10; final conversion workflow not verified |
 
 ### Hardcover validation record
 
-The submitted hardcover has ISBN **979-8-234-29378-7** and was priced at **USD 35.99** at submission. The KDP Print Previewer reported no blocking errors after repairs to oversized figures and exclusion of a source-verification manifest; the remaining non-printable-markup notices were review-only. A downloaded PDF proof and a physical proof order exist. **KDP review approval and physical print quality were pending on 2026-11-07.**
+The submitted hardcover has ISBN **979-8-234-29378-7** and was priced at **USD 35.99** at submission. The KDP Print Previewer reported no blocking errors after repairs to oversized figures and exclusion of a source-verification manifest; the remaining non-printable-markup notices were review-only. A downloaded PDF proof and a physical proof order exist. **KDP review approval and physical print quality were pending on 2026-11-07.** KDP confirmed hardcover availability on 2026-11-09 (UTC); the physical proof inspection and acceptance remain unverified in this record.
 
 ## Source-to-edition parity: outstanding
 
@@ -51,7 +51,7 @@ That manifest was excluded from the final hardcover build. Some hardcover-specif
 2. Synchronize the final Overleaf source into a controlled release branch, **without replacing or silently rewriting historical research records**.
 3. Recompile from the synchronized source and compare page count, identifiers, figure placement, and front/back matter with the submitted proof.
 4. Record a source commit, exact compiler configuration, and SHA-256 of the approved production PDF in a release manifest after parity is verified.
-5. Tag the release only when source-to-PDF parity and publication state are verified; avoid implying KDP approval before it occurs.
+5. Tag the source release only when source-to-PDF parity is verified; retail publication does not establish reproducibility.
 
 Do not silently treat the June 2026 `main.tex` architecture freeze as proof of final November hardcover reproducibility.
 
@@ -59,4 +59,4 @@ Do not silently treat the June 2026 `main.tex` architecture freeze as proof of f
 
 `main.tex` is the build orchestrator. Its June 2026 architectural freeze is a version-control milestone, **not** a prohibition on essential publication corrections. Keep new scientific prose in imported `sections/` files; review any necessary orchestrator changes as explicit release-engineering changes. Retain legacy/Pandoc compatibility only where required by the current build.
 
-The hardcover and future eBook should draw from the same reviewed scientific content but use **separate formatting/build targets**. PDF margins, forced page breaks, running headers, and non-reflowable table dimensions must not be blindly copied into EPUB.
+The hardcover and eBook should draw from the same reviewed scientific content but use **separate formatting/build targets**. PDF margins, forced page breaks, running headers, and non-reflowable table dimensions must not be blindly copied into EPUB.

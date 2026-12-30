@@ -20,7 +20,7 @@ First Hardcover Edition, 2026 · A research imprint of Zinnia Holdings LLC
 
 **Identification rule:** This chain documents the publication lineage. A DOI identifies a research record; an ISBN identifies a book edition. The ISBN does **not** supersede or redirect either DOI. The related foundational DLI-LLM paper has its **own**, separate SSRN DOI: [10.2139/ssrn.6821299](https://doi.org/10.2139/ssrn.6821299).
 
-**Status — 7 November 2026:** The hardcover manuscript was **submitted to Amazon KDP for review**, and a physical proof was ordered. KDP review, retail availability, and physical-proof acceptance must not be inferred from submission. No Kindle edition has been released.
+**Publication status — 10 November 2026 (UTC):** Amazon KDP confirmed availability of the first hardcover on 9 November and the Kindle edition on 10 November. These confirmations establish retail release, not physical-proof acceptance, GitHub source-to-edition parity, independent peer review, or empirical validation. The research DOI records and retail editions remain distinct.
 
 ## What this repository represents
 
@@ -74,15 +74,15 @@ For the formal hierarchy, terminology, and work register, see the [canon](canon/
 
 **The checked-in `main` branch has not yet been confirmed as source-identical to the final PDF submitted to KDP on 7 November 2026.** In particular, the currently inspected `main.tex` still references an archived Hypothesis 1 production manifest that was excluded from the submitted hardcover. Do not label a newly compiled PDF as the *First Hardcover Edition* merely because it builds successfully; source parity, figures, pagination, and the submitted proof must first be verified.
 
-The scientific source is intended to support multiple **publication targets** without conflating them: print-optimized PDF for the hardcover; a future, separately validated reflowable EPUB for Kindle. Kindle conversion is a **planned build**, not a currently published edition.
+The scientific source is intended to support multiple **publication targets** without conflating them: print-optimized PDF for the hardcover and a separate reflowable target for Kindle. The Kindle edition is published; the conversion workflow and source-to-edition parity of the checked-in source remain to be documented and verified.
 
 ## How to cite and distinguish records
 
 For the research record, use the **current DOI** above. For the hardcover, use the assigned **ISBN** and its actual publication status. Cite the DLI-LLM foundational paper using its separate SSRN DOI; do not transfer that identifier to the Trilogy.
 
-**Suggested manuscript-stage citation:** Leocadio, Paulo H. (2026). *The Latent Cognition Trilogy*. Zinnia Labs Publishing. First Hardcover Edition, submitted for publication. ISBN 979-8-234-29378-7. Current research record: DOI 10.13140/RG.2.2.29958.74561.
+**Suggested hardcover citation:** Leocadio, P. H. (2026). *The Latent Cognition Trilogy* (1st hardcover ed.). Zinnia Labs Publishing. ISBN 979-8-234-29378-7.
 
-This citation should be updated when the publication is approved and the retail record is live.
+The current research record remains separately identifiable by DOI 10.13140/RG.2.2.29958.74561.
 
 ## Rights, critical examination, and support
 

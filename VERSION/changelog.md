@@ -2,6 +2,18 @@
 
 This log tracks **scientific architecture**, **repository production**, and **publication milestones** separately. It does not imply that manuscript versions, research DOI records, and physical book editions share a single version number.
 
+## 2026-11-10 — Kindle availability confirmed
+
+### Publication
+- Amazon KDP confirmed availability of the Kindle edition on 2026-11-10 (UTC).
+- Kindle conversion workflow, edition-specific identifier and source-to-edition parity remain to be verified.
+
+## 2026-11-09 — First hardcover availability confirmed
+
+### Publication
+- Amazon KDP confirmed availability of the First Hardcover Edition on 2026-11-09 (UTC); ISBN **979-8-234-29378-7**.
+- Physical proof acceptance and source-to-submitted-PDF parity remain unverified. Retail release does not certify independent peer review or empirical validation.
+
 ## 2026-11-07 — First hardcover submitted for KDP review
 
 ### Publication

@@ -1,6 +1,6 @@
 # Publication and Submission Status
 
-**Record date:** 7 November 2026  
+**Record updated:** 29 December 2026  
 **Work:** *The Latent Cognition Trilogy* — Paulo H. Leocadio  
 **Publisher:** Zinnia Labs Publishing
 
@@ -9,13 +9,13 @@
 | Field | State |
 | :-- | :-- |
 | KDP submission | **Submitted 2026-11-07** |
-| KDP review | **Pending** at record date |
+| KDP review | Publication confirmed by KDP on 2026-11-09 (UTC) |
 | KDP preview | Blocking layout errors cleared on revised interior |
 | PDF proof | Downloaded |
-| Physical proof | Ordered; evaluation pending |
+| Physical proof | Ordered; evaluation and acceptance not verified in this record |
 | ISBN | **979-8-234-29378-7** |
 | List price at submission | **USD 35.99** |
-| Retail availability | Not yet confirmed by this record |
+| Retail availability | Confirmed by KDP on 2026-11-09 (UTC); current storefront inventory not verified |
 | Current ResearchGate DOI | [10.13140/RG.2.2.29958.74561](https://doi.org/10.13140/RG.2.2.29958.74561) |
 | Previous ResearchGate DOI | [10.13140/RG.2.2.32449.11363](https://doi.org/10.13140/RG.2.2.32449.11363) |
 
@@ -23,7 +23,7 @@ The DOI records describe the research publication lineage. ISBN identifies the h
 
 ## Kindle eBook
 
-**Not submitted or published.** A dedicated reflowable EPUB build from the reviewed LaTeX source is planned. Kindle Create is not a required part of the planned browser-based KDP upload workflow.
+**Published.** Amazon KDP confirmed availability on 2026-11-10 (UTC). The final conversion workflow, Kindle-specific identifier and source-to-edition parity are not yet verified in this record.
 
 ## Source release integrity
 
@@ -35,8 +35,7 @@ This independently disseminated theoretical work does **not** claim independent 
 
 ## State changes to record when confirmed
 
-- KDP review acceptance or requested corrections, with exact date.
-- Live Amazon retail listing and actual publication date.
+- Permanent retail links and storefront publication dates, distinct from KDP confirmation dates.
 - Physical proof inspection findings and approval decision.
 - Reconciled source commit, compiler/toolchain, and SHA-256 of the accepted production PDF.
-- Kindle-specific submission and availability, if pursued.
+- Kindle-specific identifier, final conversion workflow and source-to-edition parity.
